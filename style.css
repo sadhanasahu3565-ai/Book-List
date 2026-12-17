@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(218, 204, 230);
+}
+
+#list {
+    width: 50;
+    margin: auto;
+}
+
+#list li {
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
